@@ -18,6 +18,8 @@ The previous assignment content to be utilized in this project will be the aesdc
 # New Content
 New content to be covered in this assignment will be fingerprint scanner implementation, RFID scanner implementation, and GSM implementation.  All these items have not been mentioned in class, but will be based off of previous module creation.
 
+!!TODO!! Add in if the project with another course... need the specific portions of the project which will be specific to the AESD course
+
 # Source Code Organization !!TODO!!
 The Buildroot Repository will be hosted at [TBD] ApplicationX code will be hosted in in a repository at [TBD].
 
