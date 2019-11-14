@@ -26,6 +26,7 @@ TBD: Fill in this section for group projects, delete it for individual projects
 
 # Team project members:
 Rushi Macwan List high level role in the project for each member
+
 Sarah Stephany
 
 # Schedule Page
