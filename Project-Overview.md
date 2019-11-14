@@ -1,22 +1,22 @@
 # Overview
-TBD: Add your project overview, including goals and motivation.
+The purpose of this project is to make a remote security implementation for a plant monitoring and control system.
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+The target build system for this project will be Buildroot.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently Supported Hardware.
+The hardware platform to be used will be Beagle Bone Black.  The Linux kernel will be flashed to an SD card after initial testing completed using Qemu.
 
-TBD: Mention the number and type of of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+Two Beagle Bone Black boards will be requested from the department for use in this project.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+The current known open source projects to be used are ones already used in assignments: Linux, Buildroot.
 
 # Previous Assignment Content
-TBD: Mention any content covered in previous assignments you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+The previous assignment content to be utilized in this project will be the aesdchar driver.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+New content to be covered in this assignment will be fingerprint scanner implementation, RFID scanner implementation, and GSM implementation.  All these items have not been mentioned in class, but will be based off of previous module creation.
 
 # Source Code Organization
 TBD: Modify the content below Buildroot or Yocto Repository will be hosted at [TBD] ApplicationX code will be hosted in in a repository at [TBD] We request X additional repositories for application Y and Z.
