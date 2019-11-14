@@ -18,16 +18,16 @@ The previous assignment content to be utilized in this project will be the aesdc
 # New Content
 New content to be covered in this assignment will be fingerprint scanner implementation, RFID scanner implementation, and GSM implementation.  All these items have not been mentioned in class, but will be based off of previous module creation.
 
-# Source Code Organization
-TBD: Modify the content below Buildroot or Yocto Repository will be hosted at [TBD] ApplicationX code will be hosted in in a repository at [TBD] We request X additional repositories for application Y and Z.
+# Source Code Organization !!TODO!!
+The Buildroot Repository will be hosted at [TBD] ApplicationX code will be hosted in in a repository at [TBD].
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+The project is separated between the two team members listed below.  The project organization and separation of tasks can be found in the schedule page.
 
 # Team project members:
-Rushi Macwan List high level role in the project for each member
+Rushi Macwan: RFID Module and Local MySQL Database.
 
-Sarah Stephany
+Sarah Stephany: Fingerprint Module and Buzzer.
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Schedule Page] (https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page)
