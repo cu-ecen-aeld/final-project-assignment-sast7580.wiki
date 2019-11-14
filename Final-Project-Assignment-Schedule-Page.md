@@ -11,6 +11,7 @@ Please use these status icons for the status column:
 
 # Project Backlog
 | Target Milestone | Status | Owner | Issue Link |
+| ---------------- | ------ | ----- | ---------- |
 | Sprint 1 | :heavy_plus_sign: | Dan | Yocto Environment Setup |
 | Sprint 1 | :red_circle: | Dan	Package XYZ1 Addition |
 | Sprint 1 | :x: | Dan | DansAESDAwesomeApp initial implementation |
