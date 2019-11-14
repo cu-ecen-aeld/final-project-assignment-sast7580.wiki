@@ -18,4 +18,5 @@ Please use these status icons for the status column:
 | Sprint 1     | :x:                | Sarah              | [Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) |
 | Sprint 1     | :x:       | Rushi              | [Buzzer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3) |
 | Sprint 2     | :x:       | Both              | [GSM Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/5) |
-| Sprint 3     | :x:       | TBD              | [TBD]() |
+| Sprint 2     | :x:       | Rushi              | [Local MySQL Database Implementation](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6) |
+| Sprint 3     | :x:       | Both              | [Project Integration & Testing](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/7) |
