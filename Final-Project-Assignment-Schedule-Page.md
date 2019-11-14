@@ -10,7 +10,7 @@ Please use these status icons for the status column:
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
 
-## Project Backlog
+# Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_plus_sign:  | Dan              | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
