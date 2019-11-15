@@ -1,5 +1,5 @@
 # Overview
-The purpose of this project is to make a remote security implementation for a plant monitoring and control system.
+The purpose of this project is to make a remote security implementation for a plant monitoring and control system that adds employee permissions and access to physical buildings.  A request for building access will be sent by the employee and will include their badge RFID as well as their fingerprint.  This information will be added to a database to track employee access as well as allowed hours of access.  The database can be searchable for any employees in the various buildings.
 
 # Target Build System
 The target build system for this project will be Buildroot.
