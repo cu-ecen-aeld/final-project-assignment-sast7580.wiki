@@ -21,15 +21,15 @@ New content to be covered in this assignment will be fingerprint scanner impleme
 !!TODO!! Add in if the project with another course... need the specific portions of the project which will be specific to the AESD course
 
 # Source Code Organization !!TODO!!
-The Buildroot Repository will be hosted at [TBD] ApplicationX code will be hosted in in a repository at [TBD].
+The Buildroot Repository will be hosted at [Buildroot Repository](https://github.com/cu-ecen-5013/final-project-assignment-sast7580) and the Source Application Repository will be hosted at [Source Application Repository](https://github.com/cu-ecen-5013/final-project-assignment-MacRush7).
 
 # Group Overview
 The project is separated between the two team members listed below.  The project organization and separation of tasks can be found in the schedule page.
 
 # Team project members:
-Rushi Macwan: RFID Module and Local MySQL Database.
+Rushi Macwan: RFID Module(https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) and Local MySQL Database(https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6).
 
-Sarah Stephany: Fingerprint Module and Buzzer.
+Sarah Stephany: Fingerprint Module(https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) and Buzzer(https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3).
 
 # Schedule Page
-[Schedule Page] (https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page)
+[Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page)
