@@ -27,9 +27,9 @@ The Buildroot Repository will be hosted at [Buildroot Repository](https://github
 The project is separated between the two team members listed below.  The project organization and separation of tasks can be found in the schedule page.
 
 # Team project members:
-Rushi Macwan: RFID Module(https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) and Local MySQL Database(https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6).
+Rushi Macwan: [RFID Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) and [Local MySQL Database](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6).
 
-Sarah Stephany: Fingerprint Module(https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) and Buzzer(https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3).
+Sarah Stephany: [Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) and [Buzzer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3).
 
 # Schedule Page
 [Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page)
