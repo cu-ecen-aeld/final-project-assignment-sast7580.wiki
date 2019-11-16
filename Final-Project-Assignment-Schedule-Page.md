@@ -14,7 +14,7 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_plus_sign:  | Both              | [Kernel Transfer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/2) |
-| Sprint 1     | :x:       | Rushi              | [RFID Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) |
+| Sprint 1     | :heavy_plus_sign:       | Rushi              | [RFID Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) |
 | Sprint 1     | :x:       | Rushi              | [Local MySQL Database Implementation](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6) |
 | Sprint 1     | :x:                | Sarah              | [Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) |
 | Sprint 1     | :x:       | Sarah              | [Buzzer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3) |
