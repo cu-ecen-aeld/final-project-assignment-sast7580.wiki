@@ -16,8 +16,6 @@ This project will consist of three basic domains:
 
 The remote operator side is under the focus of the project development for this class. It will showcase a secure way of allowing a remote operator to enter the virtual system to monitor the activities on the industrial plant side via robust and secure connections through the cloud interface. Under circumstances of limited connectivity, a secondary cellular interface will provide the appropriate communication between the two sides via simple messaging and e-mailing services. 
 
-For more ECEN 5013 AESD specific technical details of the project, please refer to the below sections.
-
 > Please Note: This proposed project spans across three different courses in the ESE program: ECEN 5013-002 Advanced Embedded Software Development, ECEN 5783 Embedded Interface Design and ECEN 5833 Low Power Embedded Design Techniques. Prior permission from the course instructors has been requested before considering an integration of this project outside the scope of ECEN 5013 AESD. A clear work breakdown will be established highlighting the unique contribution made specific to each class and each team member. 
 
 > The above abstract has been directly borrowed from the one created for the ECEN 5783 Embedded Interface Design which can be found at this [GitHub Repository](https://github.com/MacRush7/eid-super-project.git).
@@ -27,6 +25,8 @@ For more ECEN 5013 AESD specific technical details of the project, please refer 
 The **block diagram** for the AESD-specific portion of this project can be seen below ([original source](https://github.com/MacRush7/eid-super-project/blob/master/Project%20Description/Super-Project%20Proposal/EID%20Super%20Project%20v1.jpg)):
 
 ![AESD Block Diagram](https://github.com/cu-ecen-5013/final-project-assignment-MacRush7/blob/master/AESD-specific%20Block%20Diagram.png)
+
+For more ECEN 5013 AESD specific technical details of the project, please refer to the below sections.
 
 **AESD specific project technical details:**
 
