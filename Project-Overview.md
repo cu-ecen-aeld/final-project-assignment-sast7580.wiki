@@ -42,6 +42,8 @@ For the AESD scope of this project, the following activities will be performed (
 6. Inclusion of a local MySQL database
 7. Bluetooth connectivity with a local node that will talk with the cloud interface (tentative)
 
+For the exact specification of the sensor modules to be used beyond the use of the specific hardware platform (_**BeagleBone Black**_), please refer to this list of [components](https://github.com/MacRush7/eid-super-project/blob/master/Project%20Description/Super-Project%20Proposal/Component%20Specifications.pdf) that contain AESD specific list of components as well.
+
 For a more detailed outline of the workflow this semester, please refer to our [Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page).
 
 # Target Build System
