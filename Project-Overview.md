@@ -1,35 +1,92 @@
 # Overview
-The purpose of this project is to make a remote security implementation for a plant monitoring and control system that adds employee permissions and access to physical buildings.  A request for building access will be sent by the employee and will include their badge RFID as well as their fingerprint.  This information will be added to a database to track employee access as well as allowed hours of access.  The database can be searchable for any employees in the various buildings.
+
+**Abstract:**
+
+_The proposed final project idea for the ECEN 5013 Advanced Embedded Software Development (AESD) has been built around the simple notion and philosophy of integration of IoT (connected devices) with the cloud across a huge area (i.e. an Industrial Manufacturing Plant). The prime inspiration behind this project is the fact that the end-user has control over the workplace – where critical data (e.g. number of employees working inside the plant at a specified point in time) can be traced. That said, the second inspiration revolves around the very idea that the user has the freedom to monitor and control the plant activities – probably from anywhere across the globe – as long as the user is connected to the internet or has a cellular network. Moreover, the design and objectives of this project are proposed with the premises that the user or the workplace may not have a consistent supply of internet services (assuming that are intermittent service breakdowns). Given that, it is highly critical of the system ends to meet consistently with the persistent data that rests on the cloud and the same for the data image that exists locally. Synchronization primitives in coherent merger with the buildup of cloud networking will allow the user to monitor/control the workplace._
+
+**Goals & Objectives:**
+
+_The purpose of this project is to make a remote security implementation for a plant monitoring and control system that adds employee permissions and access to physical buildings.  A request for building access will be sent by the employee and will include their badge RFID as well as their fingerprint.  This information will be added to a database to track employee access as well as allowed hours of access.  The database can be searchable for any employees in the various buildings._
+
+This project will consist of three basic domains:
+
+1. Remote Operator Side Development (will be done in ECEN 5013)
+2. Industrial Plant Side Development (will be done in ECEN 5833)
+3. AWS Cloud Interface (will be done in ECEN 5783)
+
+The remote operator side is under the focus of the project development for this class. It will showcase a secure way of allowing a remote operator to enter the virtual system to monitor the activities on the industrial plant side via robust and secure connections through the cloud interface. Under circumstances of limited connectivity, a secondary cellular interface will provide the appropriate communication between the two sides via simple messaging and e-mailing services. 
+
+For more ECEN 5013 AESD specific technical details of the project, please refer to the below sections.
+
+> Please Note: This proposed project spans across three different courses in the ESE program: ECEN 5013-002 Advanced Embedded Software Development, ECEN 5783 Embedded Interface Design and ECEN 5833 Low Power Embedded Design Techniques. Prior permission from the course instructors has been requested before considering an integration of this project outside the scope of ECEN 5013 AESD. A clear work breakdown will be established highlighting the unique contribution made specific to each class and each team member. 
+
+> The above abstract has been directly borrowed from the one created for the ECEN 5783 Embedded Interface Design which can be found at this [GitHub Repository](https://github.com/MacRush7/eid-super-project.git).
+
+**AESD specific project technical details:**
+
+From the AESD specific implementation perspectives of the project, a major part of the effort will go into the design and development of a remote and secure operational execution for an Industrial Plant Monitoring and Control System. The project goals revolve around building a custom Linux Kernel with I/O modules (i.e. supported Linux device drivers) that will allow for interactions with the operator and the cloud interface.
+
+For the AESD scope of this project, the following activities will be performed (tentatively throughout the remainder of the semester):
+
+1. Linux kernel transfer to the hardware platform
+2. Design of a module for buzzer
+3. Design of a module for fingerprint sensor
+4. Design of a module for an RFID sensor
+5. Design of a module for a GSM Module
+6. Inclusion of a local MySQL database
+7. Bluetooth connectivity with a local node that will talk with the cloud interface (tentative)
+
+For a more detailed outline of the workflow this semester, please refer to our [Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page).
 
 # Target Build System
-The target build system for this project will be Buildroot.
+
+The target build system for this project will be _**Buildroot**_.
 
 # Hardware Platform
-The hardware platform to be used will be Beagle Bone Black.  The Linux kernel will be flashed to an SD card after initial testing completed using Qemu.
 
-Two Beagle Bone Black boards will be requested from the department for use in this project.
+The hardware platform to be used in this project is _**Beagle Bone Black**_.  The Linux kernel will be flashed to an SD card after initial testing is completed using QEMU.
+
+**Two Beagle Bone Black boards** are borrowed from the department for use in this class for this project.
 
 # Open Source Projects Used
-The current known open source projects to be used are ones already used in assignments: Linux, Buildroot.
+
+The current known open source projects to be used are ones already used in assignments: _**Linux custom kernel, Buildroot build system**_.
 
 # Previous Assignment Content
-The previous assignment content to be utilized in this project will be the aesdchar driver.
+
+The previous assignment content to be mostly utilized in this project will be the _**"aesdchar" device driver**_. Apart from that, all major development can be said to be designed with the same philosophy as the aesdchar device driver.
 
 # New Content
-New content to be covered in this assignment will be fingerprint scanner implementation, RFID scanner implementation, and GSM implementation.  All these items have not been mentioned in class, but will be based off of previous module creation.
 
-!!TODO!! Add in if the project with another course... need the specific portions of the project which will be specific to the AESD course
+New content to be covered in this assignment will be writing device driver modules for the following elements:
 
-# Source Code Organization !!TODO!!
-The Buildroot Repository will be hosted at [Buildroot Repository](https://github.com/cu-ecen-5013/final-project-assignment-sast7580) and the Source Application Repository will be hosted at [Source Application Repository](https://github.com/cu-ecen-5013/final-project-assignment-MacRush7).
+1. buzzer
+2. Fingerprint sensor
+3. RFID sensor
+4. GSM module
+5. Local database inclusion
+6. Bluetooth interface with a node that connects with cloud
+
+All these items have not been mentioned in class, but will be based off of previous module creation.
+
+# Source Code Organization
+
+The Buildroot build system will be hosted at [Buildroot repository](https://github.com/cu-ecen-5013/final-project-assignment-sast7580).
+
+The relevant application sources will be hosted at [Source Application Repository](https://github.com/cu-ecen-5013/final-project-assignment-MacRush7).
 
 # Group Overview
-The project is separated between the two team members listed below.  The project organization and separation of tasks can be found in the schedule page.
 
-# Team project members:
+The project is separated between the two team members listed below.  The project organization and separation of tasks can be found on the [Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page).
+
+In general, from a high-level point of view, both the team members are associated with writing separate device drivers for the sensor modules that will be integrated in this project with the larger picture of the project as provided in the Overview section.
+
+# Team project members
+
 Rushi Macwan: [RFID Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) and [Local MySQL Database](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6).
 
 Sarah Stephany: [Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) and [Buzzer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3).
 
-# Schedule Page
+# Schedule Page Link
+
 [Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page)
