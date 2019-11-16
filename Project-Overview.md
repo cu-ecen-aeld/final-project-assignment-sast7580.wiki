@@ -20,13 +20,13 @@ For more ECEN 5013 AESD specific technical details of the project, please refer 
 
 > Please Note: This proposed project spans across three different courses in the ESE program: ECEN 5013-002 Advanced Embedded Software Development, ECEN 5783 Embedded Interface Design and ECEN 5833 Low Power Embedded Design Techniques. Prior permission from the course instructors has been requested before considering an integration of this project outside the scope of ECEN 5013 AESD. A clear work breakdown will be established highlighting the unique contribution made specific to each class and each team member. 
 
-> The above abstract has been directly borrowed from the one created for the ECEN 5783 Embedded Interface Design which can be found at this [GitHub Repository](https://github.com/MacRush7/eid-super-project.git). 
+> The above abstract has been directly borrowed from the one created for the ECEN 5783 Embedded Interface Design which can be found at this [GitHub Repository](https://github.com/MacRush7/eid-super-project.git).
 
-> The **block diagram** for the aesd portion of this project can be seen below. 
+> The high-level and general [Architectural Diagram](https://github.com/MacRush7/eid-super-project/blob/master/Project%20Breakdown/Project-4/Architecture%20Diagram.png) and [UML Sequence Diagrams](https://github.com/MacRush7/eid-super-project/blob/master/Project%20Breakdown/Project-4/UML%20Sequence%20Diagram.png) that were created for ECEN 5783 have been added here **_purely for informational purposes_** and the work is duly credited here as it was completed in ECEN 5783.
 
-![AESD Block Diagram](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/blob/master/Final%20Block%20Diagram.JPG)
+The **block diagram** for the AESD-specific portion of this project can be seen below:
 
-The high-level and general [Architectural Diagram](https://github.com/MacRush7/eid-super-project/blob/master/Project%20Breakdown/Project-4/Architecture%20Diagram.png) and [UML Sequence Diagrams](https://github.com/MacRush7/eid-super-project/blob/master/Project%20Breakdown/Project-4/UML%20Sequence%20Diagram.png) that were created for ECEN 5783 have been added here **_purely for informational purposes_** and the work is duly credited here as it was completed in ECEN 5783.
+![AESD Block Diagram](https://github.com/cu-ecen-5013/final-project-assignment-MacRush7/blob/master/AESD-specific%20Block%20Diagram.png)
 
 **AESD specific project technical details:**
 
