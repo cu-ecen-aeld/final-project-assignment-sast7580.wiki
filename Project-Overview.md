@@ -60,9 +60,13 @@ The hardware platform to be used in this project is _**Beagle Bone Black**_.  Th
 
 The current known open source projects to be used are ones already used in assignments: _**Linux custom kernel, Buildroot build system**_.
 
+_GradingComment: I'm looking for more detail here than "Linux custom kernel" or "Buildroot build system" and looking for the components you are planning to add to your buildroot build.  For instance, it looks like you plan to add the mysql package, so you should list that here.  See related comments below._
+
 # Previous Assignment Content
 
 The previous assignment content to be mostly utilized in this project will be the _**"aesdchar" device driver**_. Apart from that, all major development can be said to be designed with the same philosophy as the aesdchar device driver.
+
+_GradingComment: I don't completely understand how the aesdchar device driver will be used/useful for the purposes described here.  Please see comments below._
 
 # New Content
 
@@ -76,6 +80,8 @@ New content to be covered in this assignment will be writing device driver modul
 6. Bluetooth interface with a node that connects with cloud
 
 All these items have not been mentioned in class, but will be based off of previous module creation.
+
+_GradingComment: For Items 1-3 I would expect you will be writing user space code which interacts with GPIO or appropriate sensor interfaces, and leveraging existing open source projects you should add to the open source section.  I'd suggest adding some high level detail about how you plan to do this.  For item 4 I also expect you'll need to be using an open source driver and possibly some open source userspace code you can identify and link to the open source components list. You need to make sure you understand how/if this is possible with the hardware you are proposing. For item 5 you should add some type of detail about the software application which will be configuring and using the database.  There's a reference to "Python" in the block diagram.  Does this mean you plan to write python code for the RPi Operator block?  Will this code be running as a service?  For item 6 again you'll need some open source bluetooth drivers added to your image and probably some open source userspace software to setup a bluetooth endpoint, possibly invoked by scripts or applications you write.  Please add more details about the direction there.  You'll need both a BLE client and BLE server I presume.  I also don't completely understand how the bluetooth interface would connect with the cloud.  It seems like you need some other interaction providing network connectivity to the WWW._
 
 # Source Code Organization
 
@@ -94,6 +100,8 @@ In general, from a high-level point of view, both the team members are associate
 Rushi Macwan: [RFID Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) and [Local MySQL Database](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6).
 
 Sarah Stephany: [Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) and [Buzzer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3).
+
+_GradingComment: Who is responsible for the GSM module and bluetooth interface development work?_
 
 # Schedule Page Link
 
