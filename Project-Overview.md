@@ -60,11 +60,26 @@ The hardware platform to be used in this project is _**Beagle Bone Black**_.  Th
 
 The current known open source projects to be used are ones already used in assignments: _**Linux custom kernel, Buildroot build system**_.
 
+Apart from these necessary elements, we are looking forward to utilize, refer and enhance the open-source projects available at the below links:
+
+**Open source project references:**
+
+| Hardware Interface   | Open-source project reference links                                 | Packages to be included | Implementation Details |
+| -------------------- | ------------------------------------------------------------------- | ----------------------- | ------------ |
+| BBB - Buzzer             | References: [1](), [2](), [3](), [4](), [5]() | NA | [Page]() |
+| BBB - Fingerprint sensor             | References: [1](), [2](), [3](), [4](), [5]() | NA | [Page]() |
+| BBB - RFID sensor             | References: [1](http://papermint-designs.com/community/node/394), [2](http://papermint-designs.com/community/node/218), [3](https://github.com/ondryaso/pi-rc522/blob/master/README.md), [4](https://github.com/farm2440/rfid), [5](https://github.com/farm2440/rfid) | NA | [BBB - RFID sensor Implementation](https://github.com/cu-ecen-5013/final-project-assignment-MacRush7/wiki/BBB---RFID-sensor-Implementation) |
+| BBB - GSM module             | References: [1](), [2](), [3](), [4](), [5]() | TBD | [Page]() |
+| BBB - MySQL DB             | References: [1](), [2](), [3](), [4](), [5]() | MySQL Server Package [[Reference]](https://bootlin.com/pub/conferences/2014/elc/petazzoni-buildroot-whats-new/petazzoni-buildroot-whats-new.pdf) | [Page]() |
+| BBB - R-Pi Interface             | References: [1](), [2](), [3](), [4](), [5]() | TBD | [Page]() |
+
 _GradingComment: I'm looking for more detail here than "Linux custom kernel" or "Buildroot build system" and looking for the components you are planning to add to your buildroot build.  For instance, it looks like you plan to add the mysql package, so you should list that here.  See related comments below._
 
 # Previous Assignment Content
 
 The previous assignment content to be mostly utilized in this project will be the _**"aesdchar" device driver**_. Apart from that, all major development can be said to be designed with the same philosophy as the aesdchar device driver.
+
+The character driver implemented for the class assignments will be helpful here in understanding the interactions of the hardware device (e.g. a fingerprint sensor) with the system kernel. By that, it is meant that in general, the device will be interacting with the BBB in the user-space and ultimately, the user-space program would interact with the kernel using a device file. This way, we plan on to touch some of the concepts learnt from class assignments and hope to implement it in the final project. With time, this page will change since we are still exploring how different hardware devices can be interfaced with the BBB.
 
 _GradingComment: I don't completely understand how the aesdchar device driver will be used/useful for the purposes described here.  Please see comments below._
 
@@ -72,12 +87,14 @@ _GradingComment: I don't completely understand how the aesdchar device driver wi
 
 New content to be covered in this assignment will be writing device driver modules for the following elements:
 
-1. buzzer
+1. Buzzer
 2. Fingerprint sensor
 3. RFID sensor
 4. GSM module
-5. Local database inclusion
-6. Bluetooth interface with a node that connects with cloud
+5. MySQL local database
+6. Bluetooth interface between BBB and R-Pi (that connects with the cloud)
+
+_**Please Note: Under circumstances where we run short of time for completing the project, we would resort to use a UART connection between the BBB and R-Pi.**_
 
 All these items have not been mentioned in class, but will be based off of previous module creation.
 
@@ -97,9 +114,11 @@ In general, from a high-level point of view, both the team members are associate
 
 # Team project members
 
-Rushi Macwan: [RFID Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) and [Local MySQL Database](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6).
+Rushi Macwan: [RFID sensor](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) and [Local MySQL Database](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6).
 
-Sarah Stephany: [Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) and [Buzzer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3).
+Sarah Stephany: [Fingerprint sensor](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) and [Buzzer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3).
+
+Combined efforts: [GSM Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/5), [BBB - RPi Interface](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/8), [Project Integration & Testing](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/7) 
 
 _GradingComment: Who is responsible for the GSM module and bluetooth interface development work?_
 
