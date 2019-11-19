@@ -120,6 +120,8 @@ Sarah Stephany: [Fingerprint sensor](https://github.com/cu-ecen-5013/final-proje
 
 Combined efforts: [GSM Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/5), [BBB - RPi Interface](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/8), [Project Integration & Testing](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/7) 
 
+_**Please Note: For combined efforts, individual set of sub-tasks will be established as we make progress towards the associated sprints.**_
+
 _GradingComment: Who is responsible for the GSM module and bluetooth interface development work?_
 
 # Schedule Page Link
