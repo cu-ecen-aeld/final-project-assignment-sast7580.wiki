@@ -73,8 +73,6 @@ Apart from these necessary elements, we are looking forward to utilize, refer an
 | BBB - MySQL DB             | References: [1]() | MySQL Server Package [[Reference]](https://bootlin.com/pub/conferences/2014/elc/petazzoni-buildroot-whats-new/petazzoni-buildroot-whats-new.pdf) | [Page]() |
 | BBB - R-Pi Interface             | References: [1]() | TBD | [Page]() |
 
-_GradingComment: I'm looking for more detail here than "Linux custom kernel" or "Buildroot build system" and looking for the components you are planning to add to your buildroot build.  For instance, it looks like you plan to add the mysql package, so you should list that here.  See related comments below._
-
 # Previous Assignment Content
 
 The previous assignment content to be mostly utilized in this project will be the _**"aesdchar" device driver**_. Apart from that, all major development can be said to be designed with the same philosophy as the aesdchar device driver.
