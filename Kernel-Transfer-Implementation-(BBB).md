@@ -1,5 +1,7 @@
 # Basic Information
 
+**Associated Issue:** [Kernel Transfer (BBB)](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/2)
+
 **Kernel Transfer Implementation (for BBB):**
 
 This section explains how the Beaglebone Black hardware platform was set up for use. The following basic steps were followed in addition to the detailed general guidelines provided in the [repository](https://github.com/cu-ecen-5013/buildroot-assignments-base.git) used as a reference:
