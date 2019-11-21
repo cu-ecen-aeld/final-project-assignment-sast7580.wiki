@@ -10,7 +10,7 @@ The list of open-source resources for interfacing the BBB with the RFID sensor a
 
 | Hardware Interface   | Open-source project reference links                                 | Packages to be included |
 | -------------------- | ------------------------------------------------------------------- | ----------------------- |
-| BBB - MySQL DB             | References: [1]() | MySQL Server Package [[Reference]](https://bootlin.com/pub/conferences/2014/elc/petazzoni-buildroot-whats-new/petazzoni-buildroot-whats-new.pdf) | [MariaDB Documentation](https://mariadb.com/kb/en/library/cross-compiling-mariadb/) |
+| BBB - MySQL DB             | References: [1](https://mariadb.com/kb/en/library/cross-compiling-mariadb/), [2](https://cmake.org/cmake/help/latest/manual/cmake-toolchains.7.html?highlight=linker#cross-compiling-for-linux), [3](https://elinux.org/images/2/27/Buildroot.pdf) | MySQL Server Package [[Reference]](https://bootlin.com/pub/conferences/2014/elc/petazzoni-buildroot-whats-new/petazzoni-buildroot-whats-new.pdf) | [MariaDB Documentation](https://mariadb.com/kb/en/library/cross-compiling-mariadb/) |
 
 # Implementation
 
