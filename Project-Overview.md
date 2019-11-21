@@ -81,8 +81,6 @@ The previous assignment content to be mostly utilized in this project will be th
 
 The character driver implemented for the class assignments will be helpful here in understanding the interactions of the hardware device (e.g. a fingerprint sensor) with the system kernel. By that, it is meant that in general, the device will be interacting with the BBB in the user-space and ultimately, the user-space program would interact with the kernel using a device file. This way, we plan on to touch some of the concepts learnt from class assignments and hope to implement it in the final project. With time, this page will change since we are still exploring how different hardware devices can be interfaced with the BBB.
 
-_GradingComment: I don't completely understand how the aesdchar device driver will be used/useful for the purposes described here.  Please see comments below._
-
 # New Content
 
 New content to be covered in this assignment will be writing device driver modules for the following elements:
@@ -99,8 +97,6 @@ _**Please Note: Under circumstances where we run short of time for completing th
 All these items have not been mentioned in class, but will be based off of previous module creation.
 
 **Please see the _Implementation Details_ column in the "Open-source Projects Used" section for further details on how we plan to implement every issue that has been added to the project.**
-
-_GradingComment: For Items 1-3 I would expect you will be writing user space code which interacts with GPIO or appropriate sensor interfaces, and leveraging existing open source projects you should add to the open source section.  I'd suggest adding some high level detail about how you plan to do this.  For item 4 I also expect you'll need to be using an open source driver and possibly some open source userspace code you can identify and link to the open source components list. You need to make sure you understand how/if this is possible with the hardware you are proposing. For item 5 you should add some type of detail about the software application which will be configuring and using the database.  There's a reference to "Python" in the block diagram.  Does this mean you plan to write python code for the RPi Operator block?  Will this code be running as a service?  For item 6 again you'll need some open source bluetooth drivers added to your image and probably some open source userspace software to setup a bluetooth endpoint, possibly invoked by scripts or applications you write.  Please add more details about the direction there.  You'll need both a BLE client and BLE server I presume.  I also don't completely understand how the bluetooth interface would connect with the cloud.  It seems like you need some other interaction providing network connectivity to the WWW._
 
 # Source Code Organization
 
@@ -123,8 +119,6 @@ Sarah Stephany: [Fingerprint sensor](https://github.com/cu-ecen-5013/final-proje
 Combined efforts: [GSM Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/5), [BBB - RPi Interface](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/8), [Project Integration & Testing](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/7) 
 
 _**Please Note: For combined efforts, individual set of sub-tasks will be established as we make progress towards the associated sprints.**_
-
-_GradingComment: Who is responsible for the GSM module and bluetooth interface development work?_
 
 # Schedule Page Link
 
