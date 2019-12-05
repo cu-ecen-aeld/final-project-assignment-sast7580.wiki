@@ -46,6 +46,14 @@ For the exact specification of the sensor modules to be used beyond the use of t
 
 For a more detailed outline of the workflow this semester, please refer to our [Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page).
 
+**General Project Implementation Details:**
+
+In general, the block diagram above demonstrates that information will flow from the sensors to the Beaglebone Black (BBB) node. The BBB node will send the same data to the Raspberry Pi (RPI) node which further stores this information in a local MySQL Database. The RPI node will then be connected to the Amazon AWS Cloud IOT Core with which it will share the data stored in its local MySQL Database.
+
+The AWS Cloud will form a bridge between the RPI node in the AESD project and the RPI node on the industry-side. The RPI node on the industry side is again connected to a similar set of sensors as are implemented in AESD. The RPI node on the industry side is also interfaced with a BT Friend Node which is interfaced with a BT Low-Power Node. 
+
+A grid eye sensor present on the BT Low-Power node checks for human presence inside the industry plant during the set monitoring time. The BT Friend Node listens to the alerts from the BT Friend Node and transfers the feedback to the RPI node on the industry-side. The RPI node on the industry side finally sends the feedback to the AWS Cloud which shares the data with the RPI node in the AESD project. If there is no internet connection on the industry side of the project, the AWS Cloud will send text messages regarding the internet disconnection to the GSM module interfaced with the BBB node in the AESD project.
+ 
 # Target Build System
 
 The target build system for this project will be _**Buildroot**_.
