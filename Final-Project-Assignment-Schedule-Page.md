@@ -16,10 +16,10 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:  | Both              | [Kernel Transfer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/2) |
 | Sprint 1     | :heavy_check_mark:                | Sarah              | [Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) |
 | Sprint 2     | :heavy_check_mark:       | Sarah              | [Buzzer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3) |
-| Sprint 2     | :heavy_check_mark:                | Sarah              | [Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/11) |
+| Sprint 2     | :heavy_check_mark:                | Sarah              | [Fingerprint Module Sprint 2](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/11) |
 | Sprint 1     | :heavy_plus_sign:       | Rushi              | [Local MySQL Database Implementation](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6) |
 | Sprint 2     | :heavy_plus_sign:       | Rushi              | [RFID Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) |
 | Sprint 2     | :x:       | Both              | [GSM Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/5) |
 | Sprint 2     | :x:       | Both              | [BBB - RPi Interface](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/8) |
-| Sprint 3 | :heavy_plus_sign: | Sarah | [Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/14)
+| Sprint 3 | :heavy_plus_sign: | Sarah | [Fingerprint Module Sprint 3](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/14)
 | Sprint 3     | :red_circle:       | Both              | [Project Integration & Testing](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/7) |
