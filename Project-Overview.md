@@ -22,7 +22,7 @@ The remote operator side is under the focus of the project development for this 
 
 > The high-level and general [Architectural Diagram](https://github.com/MacRush7/eid-super-project/blob/master/Project%20Breakdown/Project-4/Architecture%20Diagram.png) and [UML Sequence Diagrams](https://github.com/MacRush7/eid-super-project/blob/master/Project%20Breakdown/Project-4/UML%20Sequence%20Diagram.png) that were created for ECEN 5783 have been added here **_purely for informational purposes_** and the work is duly credited here as it was completed in ECEN 5783.
 
-The **block diagram** for the AESD-specific portion of this project can be seen below ([original source](https://github.com/MacRush7/eid-super-project/blob/master/Project%20Description/Super-Project%20Proposal/EID%20Super%20Project%20v1.jpg)):
+The **block diagram** for the AESD-specific portion of this project can be seen below ([original source](https://github.com/MacRush7/eid-super-project/blob/master/Project%20Description/Super-Project%20Proposal/EID%20Super%20Project%20v2.png)):
 
 ![AESD Block Diagram](https://github.com/cu-ecen-5013/final-project-assignment-MacRush7/blob/master/AESD-specific%20Block%20Diagram.png)
 
