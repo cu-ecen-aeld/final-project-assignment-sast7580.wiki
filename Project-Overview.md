@@ -60,9 +60,7 @@ The target build system for this project will be _**Buildroot**_.
 
 # Hardware Platform
 
-The hardware platform to be used in this project is _**Beagle Bone Black**_.  The Linux kernel will be flashed to an SD card after initial testing is completed using QEMU.
-
-**Two Beagle Bone Black boards** are borrowed from the department for use in this class for this project.
+The hardware platforms to be used in this project include one _**Beagle Bone Black (BBB) node**_ and one _**Raspberry Pi (RPI) node**_. Buildroot will be run on the BBB node. Raspbian will be run on the RPI node.
 
 # Open Source Projects Used
 
