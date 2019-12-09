@@ -23,4 +23,4 @@ Please use these status icons for the status column:
 | Sprint 3     | :heavy_plus_sign:       | Rushi              | [GSM Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/5) |
 | Sprint 3     | :heavy_plus_sign:       | Both              | [BBB - RPi Interface](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/8) |
 | Sprint 3 | :heavy_plus_sign: | Sarah | [Fingerprint Module Sprint 3](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/14)
-| Sprint 3     | :red_circle:       | Both              | [Project Integration & Testing](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/7) |
+| Sprint 3     | :x:       | Both              | [Project Integration & Testing](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/7) |
