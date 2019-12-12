@@ -41,19 +41,6 @@ The hardware platforms that was used in this project is a _**Raspberry Pi**_.
 
 The current known open source projects to be used are ones already used in assignments: _**Linux custom kernel, Buildroot build system**_.
 
-Apart from these necessary elements, we are looking forward to utilize, refer and enhance the open-source projects available at the below links:
-
-**Open source project references:**
-
-| Hardware Interface   | Open-source project reference links                                 | Packages to be included | Implementation Details |
-| -------------------- | ------------------------------------------------------------------- | ----------------------- | ------------ |
-| BBB - Buzzer             | References: [1]() | NA | [Page]() |
-| BBB - Fingerprint sensor             | References: [1]() | NA | [Page]() |
-| BBB - RFID sensor             | References: [1](http://papermint-designs.com/community/node/394), [2](http://papermint-designs.com/community/node/218), [3](https://github.com/ondryaso/pi-rc522/blob/master/README.md), [4](https://github.com/farm2440/rfid), [5](https://github.com/farm2440/rfid), [6](https://pimylifeup.com/raspberry-pi-rfid-rc522/) | NA | [BBB - RFID sensor Implementation](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/BBB---RFID-Sensor-Implementation) |
-| BBB - GSM module             | References: [1]() | TBD | [Page]() |
-| BBB - MySQL DB             | References: References: [1](https://mariadb.com/kb/en/library/cross-compiling-mariadb/), [2](https://cmake.org/cmake/help/latest/manual/cmake-toolchains.7.html?highlight=linker#cross-compiling-for-linux), [3](https://elinux.org/images/2/27/Buildroot.pdf) | MySQL Server Package [[Reference]](https://bootlin.com/pub/conferences/2014/elc/petazzoni-buildroot-whats-new/petazzoni-buildroot-whats-new.pdf) | [MariaDB Documentation](https://mariadb.com/kb/en/library/cross-compiling-mariadb/) | MySQL Server Package [[Reference]](https://bootlin.com/pub/conferences/2014/elc/petazzoni-buildroot-whats-new/petazzoni-buildroot-whats-new.pdf) | [BBB - MySQL (MariaDB) Implementation](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/BBB-MySQL-(MariaDB)-Implementation) |
-| BBB - R-Pi Interface             | References: [1]() | TBD | [Page]() |
-
 # Previous Assignment Content
 
 The previous assignment content to be mostly utilized in this project will be the _**"aesdchar" device driver**_. Apart from that, all major development can be said to be designed with the same philosophy as the aesdchar device driver.
